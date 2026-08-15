@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HOME PAGE ================= -->
+
+    <div id="homePage" class="page">
+
+        <!-- LEFT PROFILE SECTION -->
+        <aside class="profile-section">
+
+            <div class="profile-content">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <h2>Divya Lakshmi S</h2>
+
+                <p class="roll-number">
+                    Roll No: 23UAD035
+                </p>
+
+                <div class="profile-line"></div>
+
+                <p class="subject">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Disaster Management
+                </p>
+
+                <p class="student">
+                    Student
+                </p>
+
+            </div>
+
+            <div class="profile-footer">
+                <p>Stay Alert • Stay Safe</p>
+            </div>
+
+        </aside>
+
+
+        <!-- RIGHT DISASTER SECTION -->
+        <main class="disaster-section">
+
+            <div class="heading">
+
+                <p class="small-title">
+                    DISASTER AWARENESS
+                </p>
+
+                <h1>
+                    Disaster Management
+                </h1>
+
+                <p>
+                    Learn how to prepare, respond and stay safe during disasters.
+                </p>
+
+            </div>
+
+
+            <!-- DISASTER CARDS -->
+
+            <div class="disaster-grid">
+
+                <div class="disaster-card"
+                     onclick="showDisaster('flood')">
+
+                    <img src="images/images2.jpg" alt="Flood">
+
+                    <div class="card-overlay">
+                        <h2>Flood</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+
+                <div class="disaster-card"
+                     onclick="showDisaster('tsunami')">
+
+                    <img src="images/images1.jpg" alt="Tsunami">
+
+                    <div class="card-overlay">
+                        <h2>Tsunami</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+
+                <div class="disaster-card"
+                     onclick="showDisaster('earthquake')">
+
+                    <img src="images/images3.jpg" alt="Earthquake">
+
+                    <div class="card-overlay">
+                        <h2>Earthquake</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+
+                <div class="disaster-card"
+                     onclick="showDisaster('fire')">
+
+                    <img src="images/images4.jpg" alt="Fire">
+
+                    <div class="card-overlay">
+                        <h2>Fire</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+
+                <div class="disaster-card"
+                     onclick="showDisaster('cyclone')">
+
+                    <img src="images/images5.jpg" alt="Cyclone">
+
+                    <div class="card-overlay">
+                        <h2>Cyclone</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+
+                <div class="disaster-card"
+                     onclick="showDisaster('landslide')">
+
+                    <img src="images/images6.jpg" alt="Landslide">
+
+                    <div class="card-overlay">
+                        <h2>Landslide</h2>
+                        <span>Learn More →</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- ================= DETAIL PAGE ================= -->
+
+    <div id="detailPage" class="detail-page">
+
+        <button class="back-button" onclick="goHome()">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back
+        </button>
+
+
+        <div class="detail-container">
+
+            <!-- HEADER -->
+
+            <div class="detail-header">
+
+                <div>
+
+                    <p class="small-title">
+                        DISASTER INFORMATION
+                    </p>
+
+                    <h1 id="disasterTitle">
+                        Flood
+                    </h1>
+
+                </div>
+
+                <div class="danger-icon">
+                    <i id="disasterIcon" class="fa-solid fa-water"></i>
+                </div>
+
+            </div>
+
+
+            <!-- IMAGE -->
+
+            <div class="detail-image-container">
+
+                <img id="disasterImage"
+                     src="images/flood.jpg"
+                     alt="Disaster">
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <section class="info-box">
+
+                <h2>
+                    <i class="fa-solid fa-circle-info"></i>
+                    What is this Disaster?
+                </h2>
+
+                <p id="description"></p>
+
+            </section>
+
+
+            <!-- FIVE IMPORTANT POINTS -->
+
+            <section class="info-box">
+
+                <h2>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    5 Important Points
+                </h2>
+
+                <ol id="importantPoints"></ol>
+
+            </section>
+
+
+            <!-- SAFETY GUIDELINES -->
+
+            <section class="info-box">
+
+                <h2>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    5 Safety Guidelines
+                </h2>
+
+                <ol id="guidelines"></ol>
+
+            </section>
+
+
+            <!-- DOS AND DONTS -->
+
+            <div class="dos-donts">
+
+                <section class="do-box">
+
+                    <h2>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Do's
+                    </h2>
+
+                    <ul id="dos"></ul>
+
+                </section>
+
+
+                <section class="dont-box">
+
+                    <h2>
+                        <i class="fa-solid fa-circle-xmark"></i>
+                        Don'ts
+                    </h2>
+
+                    <ul id="donts"></ul>
+
+                </section>
+
+            </div>
+
+
+            <!-- HELPLINES -->
+
+            <section class="helpline-box">
+
+                <h2>
+                    <i class="fa-solid fa-phone"></i>
+                    Emergency Helplines
+                </h2>
+
+                <div class="helplines">
+
+                    <a href="tel:112">
+                        <span>Emergency</span>
+                        <strong>112</strong>
+                    </a>
+
+                    <a href="tel:101">
+                        <span>Fire & Rescue</span>
+                        <strong>101</strong>
+                    </a>
+
+                    <a href="tel:108">
+                        <span>Ambulance</span>
+                        <strong>108</strong>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- BACK BUTTON -->
+
+            <button class="bottom-back" onclick="goHome()">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Disasters
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
